@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Moiixes | Eric Navarro Abreu</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .gold-text {
+            color: #d4af37; /* Tono dorado elegante */
+        }
+
+        /* Cabecera / Hero Section */
+        header {
+            background: linear-gradient(rgba(13, 13, 13, 0.8), rgba(13, 13, 13, 0.9)), url('https://images.unsplash.com/photo-1516873240891-4bf014598ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 4em;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #b3b3b3;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        /* Secciones */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+        }
+
+        /* Grid de Servicios y Géneros */
+        .grid-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 30px;
+            flex: 1 1 300px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+
+        .card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .genre-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .genre-tag {
+            background-color: #2a2a2a;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            border: 1px solid #444;
+        }
+
+        /* Lista de Eventos */
+        .events-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .events-list li::before {
+            content: '✓';
+            color: #d4af37;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Botón de Contacto / CTA */
+        .cta-section {
+            text-align: center;
+            background-color: #1a1a1a;
+            padding: 50px 20px;
+            border-top: 1px solid #333;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d4af37;
+            color: #0d0d0d;
+            padding: 15px 35px;
+            font-size: 1.2em;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #b5952f;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0a0a0a;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="gold-text">DJ Moiixes</h1>
+        <p>Eric Navarro Abreu</p>
+        <p>La banda sonora perfecta para que tu evento sea inolvidable. Adaptabilidad, energía y la mejor selección musical para todas las generaciones.</p>
+    </header>
+
+    <section>
+        <h2 class="section-title">Servicios para <span class="gold-text">Eventos</span></h2>
+        <div class="card">
+            <p>Desde la elegancia de una ceremonia hasta la energía de un festival. Cubro todo tipo de celebraciones adaptando el equipo y la música a tus necesidades:</p>
+            <ul class="events-list">
+                <li>Bodas</li>
+                <li>Comuniones</li>
+                <li>Bautizos</li>
+                <li>Fin de Año</li>
+                <li>Cumpleaños</li>
+                <li>Graduaciones</li>
+                <li>Cualquier tipo de fiesta deseada</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Estilos <span class="gold-text">Musicales</span></h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3 class="gold-text">Energía & Club</h3>
+                <p>Sesiones contundentes para no dejar de bailar en toda la noche.</p>
+                <ul class="genre-list">
+                    <li class="genre-tag">Techno</li>
+                    <li class="genre-tag">House</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3 class="gold-text">Urbano & Latino</h3>
+                <p>Rompiendo la pista con los ritmos más actuales y las mejores mezclas urbanas al puro estilo de Bad Bunny o Jhayco.</p>
+                <ul class="genre-list">
+                    <li class="genre-tag">Reggaetón</li>
+                    <li class="genre-tag">Trap</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3 class="gold-text">Clásicos</h3>
+                <p>Un viaje en el tiempo ideal para cantar a pleno pulmón en bodas y fiestas generacionales.</p>
+                <ul class="genre-list">
+                    <li class="genre-tag">Remember</li>
+                    <li class="genre-tag">Éxitos de siempre</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-section">
+        <h2>¿Listo para subir el volumen de tu evento?</h2>
+        <p>Contacta conmigo para consultar disponibilidad y presupuestos sin compromiso.</p>
+        <a href="mailto:tu-correo@ejemplo.com" class="btn">Reserva tu fecha</a>
+    </div>
+
+    <footer>
+        &copy; 2026 DJ Moiixes (Eric Navarro Abreu). Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
